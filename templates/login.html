@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236366f1'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='18' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<title>登录 - 开发任务管理</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(135deg, #f0f4ff 0%, #faf5ff 50%, #fef3f2 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.card { background: rgba(255,255,255,.9); backdrop-filter: blur(20px); border: 1px solid rgba(226,232,240,.6); border-radius: 18px; padding: 40px; width: 360px; box-shadow: 0 20px 40px -8px rgba(0,0,0,.12), 0 8px 16px -4px rgba(0,0,0,.06); }
+.logo { width: 48px; height: 48px; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 20px; margin: 0 auto 16px; box-shadow: 0 4px 12px rgba(99,102,241,.3); }
+h1 { font-size: 20px; font-weight: 700; color: #0f172a; text-align: center; margin-bottom: 28px; letter-spacing: -0.4px; }
+.form-group { margin-bottom: 18px; }
+label { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 600; color: #334155; }
+input { width: 100%; padding: 11px 14px; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 14px; font-family: inherit; background: #f8fafc; transition: all .2s; }
+input:focus { outline: none; border-color: #6366f1; box-shadow: 0 0 0 3px rgba(99,102,241,.1); background: #fff; }
+.btn { width: 100%; padding: 11px; border: none; border-radius: 10px; cursor: pointer; font-size: 14px; font-weight: 600; font-family: inherit; background: linear-gradient(135deg, #6366f1 0%, #7c3aed 100%); color: #fff; box-shadow: 0 2px 8px rgba(99,102,241,.25); transition: all .2s; }
+.btn:hover { box-shadow: 0 4px 16px rgba(99,102,241,.35); transform: translateY(-1px); }
+.btn:active { transform: scale(.98); }
+.error { background: #fef2f2; color: #ef4444; padding: 10px 14px; border-radius: 8px; font-size: 13px; margin-bottom: 18px; text-align: center; }
+.hint { text-align: center; font-size: 12px; color: #94a3b8; margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">T</div>
+  <h1>开发任务管理</h1>
+  {% if error %}<div class="error">{{ error }}</div>{% endif %}
+  <form method="POST" action="/login">
+    <div class="form-group">
+      <label>用户名</label>
+      <input type="text" name="username" autofocus required>
+    </div>
+    <div class="form-group">
+      <label>密码</label>
+      <input type="password" name="password" required>
+    </div>
+    <button type="submit" class="btn">登录</button>
+  </form>
+  <div class="hint">默认账号 admin / admin（可在环境变量 APP_USER / APP_PASS 修改）</div>
+</div>
+</body>
+</html>
