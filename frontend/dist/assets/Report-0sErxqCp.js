@@ -1,0 +1,1 @@
+import{_ as r}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{c as t,a as o,o as s}from"./index-DxwbF8nQ.js";const a={class:"report-wrap"},p={__name:"Report",setup(c){return(_,e)=>(s(),t("div",a,[...e[0]||(e[0]=[o("iframe",{src:"/report/index.html",class:"report-frame",title:"转正报告"},null,-1)])]))}},m=r(p,[["__scopeId","data-v-55540be2"]]);export{m as default};

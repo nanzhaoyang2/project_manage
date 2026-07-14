@@ -1,0 +1,67 @@
+============================================================
+  开发环境启动中
+  前端: http://localhost:5273
+  后端: http://localhost:5290
+  按 Ctrl+C 停止全部服务
+============================================================
+[36m[dev][0m 启动后端: E:\CODE\vibe\project_manage\.venv\Scripts\python.exe (端口 5290)
+[36m[dev][0m 启动前端: npm run dev (端口 5273)
+[36m[frontend][0m 
+[36m[frontend][0m > project-manage-frontend@1.0.0 dev
+[36m[frontend][0m > vite
+[36m[frontend][0m 
+[36m[backend][0m  * Serving Flask app 'app'
+[36m[backend][0m  * Debug mode: off
+[36m[backend][0m WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+[36m[backend][0m  * Running on all addresses (0.0.0.0)
+[36m[backend][0m  * Running on http://127.0.0.1:5290
+[36m[backend][0m  * Running on http://172.18.30.161:5290
+[36m[backend][0m Press CTRL+C to quit
+[36m[frontend][0m 
+[36m[frontend][0m   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m657[22m[2m[0m ms[22m
+[36m[frontend][0m 
+[36m[frontend][0m   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5273[22m/[39m
+[36m[frontend][0m   [32m➜[39m  [1mNetwork[22m: [36mhttp://2.0.10.216:[1m5273[22m/[39m
+[36m[frontend][0m   [32m➜[39m  [1mNetwork[22m: [36mhttp://172.18.30.161:[1m5273[22m/[39m
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:19] "GET /api/me HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:20] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:29] "GET /api/tasks?status=4&page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:29] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:30] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:32] "GET /api/tasks?status=4&page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:33] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:36] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:46] "GET /api/tasks?page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:47] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:52] "PATCH /api/tasks/39 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:52] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:43:53] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:00] "GET /api/tasks?page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:00] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:03] "PATCH /api/tasks/39 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:03] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:04] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:08] "GET /api/tasks?page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:09] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:10] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:13] "GET /api/tasks?page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:13] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:15] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:17] "GET /api/tasks?status=4&page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:18] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:19] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:27] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:28] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:58] "GET /api/settings/redmine HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:44:59] "GET /api/logs?page=1&per_page=50 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:00] "GET /api/weekly-report/items?week_start=2026-07-13 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:01] "GET /api/tasks?page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:01] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:01] "GET /api/logs?page=1&per_page=50 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:01] "GET /api/tasks?page=1&per_page=10 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:02] "GET /api/tasks/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:02] "GET /api/dashboard/stats HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:02] "GET /api/weekly-report/items?week_start=2026-07-13 HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:03] "GET /api/settings/redmine HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:04] "GET /api/settings/redmine HTTP/1.1" 200 -
+[36m[backend][0m 127.0.0.1 - - [14/Jul/2026 17:45:06] "GET /api/dashboard/stats HTTP/1.1" 200 -
